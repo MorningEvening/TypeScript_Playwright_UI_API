@@ -1,0 +1,5 @@
+{
+    "wrong_password" : "admin345",
+    "invalid_cred_text" : "Invalid credentials",
+    "Username_pass_blank" : "Required"
+}

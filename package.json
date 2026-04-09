@@ -1,0 +1,30 @@
+{
+  "name": "typescript-pom_framework",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test_demo": "cross-env ENV_NAME=demo npx playwright test",
+    "test_demo_chromium": "cross-env ENV_NAME=demo npx playwright test --project=chromium --headed",
+    "test_api" :"npx playwright test tests/api-tests --project=api-tests",
+    "test_api_qa": "cross-env ENV_NAME=qa npx playwright test --project=api-tests",
+    "test_ui_login" : "cross-env ENV_NAME=demo npx playwright test --project=chromium --headed --grep=@Login",
+    "test_ui_folder" : "cross-env ENV_NAME=demo npx playwright test tests/ui-tests --project=chromium --headed",
+    "test_ui_dashboard" : "cross-env ENV_NAME=demo npx playwright test tests/ui-tests/dashboard-module.spec --project=chromium --headed",
+    "test_ui_pim" :  "cross-env ENV_NAME=demo npx playwright test tests/ui-tests/PIM-module.spec.ts --project=chromium --headed",
+    "test_ui_Negative_TC" : "cross-env ENV_NAME=demo npx playwright test --project=chromium --headed --grep=@Negative",
+    "test_ui_last_failed" : "cross-env ENV_NAME=demo npx playwright test --project=chromium --headed --last-failed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.5.2",
+    "cross-env": "^10.1.0"
+  },
+  "dependencies": {
+    "crypto-js": "^4.2.0",
+    "dotenv": "^17.4.1"
+  }
+}
